@@ -20,6 +20,8 @@
  * context.
  */
 
+import { phoneDisplay } from "@/content/site";
+
 export type FaqItem = {
   q: string;
   a: string;
@@ -59,7 +61,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: "How do I start a project with Kenzed Tech Lab?",
-        a: "Send the workflow or problem that is costing the most time to kenzedTechlab@gmail.com, or call +91 76990 01138. The first step is a scoping conversation, not a proposal document.",
+        a: `Send the workflow or problem that is costing the most time to kenzedtechlab@gmail.com, or call ${phoneDisplay}. The first step is a scoping conversation, not a proposal document.`,
       },
       {
         q: "Does Kenzed Tech Lab only build AI systems?",
@@ -219,7 +221,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: "How do I get a quote for one of these products?",
-        a: "Choose Enquire on a product to prepare a message with your requirements. You can send it through WhatsApp or email, or call +91 76990 01138.",
+        a: `Choose Enquire on a product to prepare a message with your requirements. You can send it through WhatsApp or email, or call ${phoneDisplay}.`,
       },
     ],
   },
@@ -239,7 +241,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: "How do I apply for the Kenzed Tech Lab training programme?",
-        a: "Apply through the form on the Live Projects page, or email kenzedTechlab@gmail.com. Seats are confirmed after a short screening call.",
+        a: "Apply through the form on the Live Projects page, or email kenzedtechlab@gmail.com. Seats are confirmed after a short screening call.",
       },
     ],
   },
@@ -275,7 +277,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: "Is Kenzed Tech Lab hiring?",
-        a: "Roles and openings are handled through kenzedTechlab@gmail.com. Kenzed Tech Lab also runs a live-projects training programme that places people inside real delivery work.",
+        a: "Roles and openings are handled through kenzedtechlab@gmail.com. Kenzed Tech Lab also runs a live-projects training programme that places people inside real delivery work.",
       },
     ],
   },
@@ -287,7 +289,7 @@ export const faqGroups: FaqGroup[] = [
     items: [
       {
         q: "How do I contact Kenzed Tech Lab?",
-        a: "Email kenzedTechlab@gmail.com or call +91 76990 01138. The contact form on kenzed.in reaches the same inbox, and WhatsApp is available on the same number.",
+        a: `Email kenzedtechlab@gmail.com or call ${phoneDisplay}. The contact form on kenzed.in reaches the same inbox, and WhatsApp is available on the same number.`,
       },
       {
         q: "How quickly does Kenzed Tech Lab reply?",
@@ -361,7 +363,7 @@ export function serviceFaq(service: {
     },
     {
       q: `How do I start a ${service.title} project?`,
-      a: "Email kenzedTechlab@gmail.com or call +91 76990 01138. The first step is a scoping conversation.",
+      a: `Email kenzedtechlab@gmail.com or call ${phoneDisplay}. The first step is a scoping conversation.`,
     }
   );
 

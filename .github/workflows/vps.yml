@@ -402,7 +402,8 @@ jobs:
           # the content actually being served is this build.
           echo "--- content ---"
           home="$(curl -sL --max-time 25 https://kenzed.in/)"
-          for probe in "7699001138" "kenzedTechlab@gmail.com"; do
+          phone_href="$(node -p 'require("node:fs").readFileSync("dist/index.html", "utf8").match(/href="(tel:\+\d+)"/)[1]')"
+          for probe in "$phone_href" "kenzedtechlab@gmail.com"; do
             if printf '%s' "$home" | grep -q "$probe"; then
               printf '  ok       %s\n' "$probe"
             else

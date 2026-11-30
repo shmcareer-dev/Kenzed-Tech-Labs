@@ -11,8 +11,8 @@ export const site = {
     "Premium agentic AI, machine learning and software development company engineering production-grade intelligent systems.",
   /** Public origin. Override with NEXT_PUBLIC_SITE_URL in .env.local. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://kenzed.in",
-  email: "kenzedTechlab@gmail.com",
-  phone: "+91-7699001138",
+  email: "kenzedtechlab@gmail.com",
+  phone: "+91-7699001137",
   foundedTeamSize: 25,
 } as const;
 
