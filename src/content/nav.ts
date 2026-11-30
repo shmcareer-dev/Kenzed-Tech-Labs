@@ -24,6 +24,9 @@ export type NavEntry = {
   changeFrequency: "weekly" | "monthly";
 };
 
+export const productStudioDescription =
+  "Explore Chintan, Kenzed LMS, Kenzed ERP, Kenzed CRM, CareerKing and live college websites, with feature guides and screenshots.";
+
 /** The sections a visitor is meant to find. Order is deliberate: it is the
     order of importance, and sitelink candidates are read from the top. */
 export const primaryNav: NavEntry[] = [
@@ -46,8 +49,7 @@ export const primaryNav: NavEntry[] = [
   {
     name: "Product Studio",
     path: "/product-studio",
-    description:
-      "Six systems Kenzed built and runs in production, including Kenzed LMS, Kenzed ERP, Kenzed CRM and CareerKing.",
+    description: productStudioDescription,
     priority: 0.8,
     changeFrequency: "monthly",
   },

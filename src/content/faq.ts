@@ -195,15 +195,23 @@ export const faqGroups: FaqGroup[] = [
     items: [
       {
         q: "What products has Kenzed Tech Lab built?",
-        a: "Six live systems: Kenzed LMS, Kenzed ERP, Kenzed CRM, CareerKing, and the websites for Annapurna Nursing Institute and the School of Hospitality & Management. Every one is reachable in production, and the product page shows real screenshots rather than mockups.",
+        a: "Explore Chintan, Kenzed LMS, Kenzed ERP, Kenzed CRM, CareerKing and the live websites for Annapurna Nursing Institute and the School of Hospitality & Management.",
       },
       {
-        q: "Can Kenzed LMS or Kenzed ERP be licensed?",
+        q: "What can I do with Chintan?",
+        a: "Write notes and nested pages, organise records in databases, track tasks and plan events. You can keep a personal workspace or share one with others using editor and viewer permissions.",
+      },
+      {
+        q: "Can Kenzed LMS, ERP or CRM be licensed?",
         a: "Yes. Kenzed LMS, Kenzed ERP and Kenzed CRM are platforms Kenzed Tech Lab licenses to institutions and businesses. Pricing is scoped per institution because seats, campuses, integrations and hosting all move the number.",
       },
       {
         q: "What is Kenzed ERP?",
-        a: "A multi-tenant SaaS ERP for institution groups covering admissions, fees, attendance, examinations, academics and compliance. Each campus keeps its own rules while management sees the whole group in real time, and an AI assistant answers questions against live data.",
+        a: "Kenzed ERP manages admissions, fees, timetables, attendance, records and day-to-day operations for colleges and campus groups. Teams can set campus and role-based permissions, and students can see their schedules, balances, receipts and notices in a separate portal.",
+      },
+      {
+        q: "What is the difference between Kenzed CRM and ERP?",
+        a: "Kenzed CRM helps admissions staff handle enquiries, calls and follow-ups through enrolment. Kenzed ERP handles wider campus operations including admission forms, fees, timetables, attendance and student records.",
       },
       {
         q: "Do the college websites really have a voice assistant?",
@@ -211,7 +219,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: "How do I get a quote for one of these products?",
-        a: "Every product on the Kenzed Tech Lab product page has an Enquire now button that opens a short lead form. Alternatively, email kenzedTechlab@gmail.com or call +91 76990 01138.",
+        a: "Choose Enquire on a product to prepare a message with your requirements. You can send it through WhatsApp or email, or call +91 76990 01138.",
       },
     ],
   },

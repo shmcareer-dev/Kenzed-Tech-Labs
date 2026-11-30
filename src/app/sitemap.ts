@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 
 import { allNav } from "@/content/nav";
+import { productPath, products } from "@/content/products";
 import { services } from "@/content/services";
 import { canonicalUrl } from "@/lib/seo";
 
@@ -31,6 +32,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...services.map((service) => ({
       url: canonicalUrl(`/services/${service.slug}`),
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
+    ...products.map((product) => ({
+      url: canonicalUrl(productPath(product.slug)),
       lastModified,
       changeFrequency: "monthly" as const,
       priority: 0.8,

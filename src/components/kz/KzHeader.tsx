@@ -30,7 +30,7 @@ const nav = [
  */
 const MEGA = [
   { href: "/services", label: "Services", num: "02", note: "AI, ML & Software Development Services" },
-  { href: "/product-studio", label: "Product Studio", num: "03", note: "AI Products & Pricing" },
+  { href: "/product-studio", label: "Product Studio", num: "03", note: "Platforms & Live Websites" },
   { href: "/live-projects", label: "Live Projects", num: "04", note: "Live Projects & AI Training in Durgapur" },
 ];
 const TOP = ["/technology", "/infrastructure", "/process", "/about"];

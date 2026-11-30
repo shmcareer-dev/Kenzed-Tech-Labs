@@ -14,7 +14,7 @@
 import { faqGroups, serviceFaq } from "@/content/faq";
 import { longStory, mission, vision } from "@/content/company";
 import { legalPages, primaryNav } from "@/content/nav";
-import { products } from "@/content/products";
+import { productPath, products } from "@/content/products";
 import { services } from "@/content/services";
 import { locations, phoneDisplay, site } from "@/content/site";
 import { canonicalUrl } from "@/lib/seo";
@@ -78,14 +78,11 @@ function build(): string {
     L.push("");
     L.push(product.summary);
     L.push("");
+    L.push(`Product guide: ${canonicalUrl(productPath(product.slug))}`);
     L.push(`Live at: ${product.liveUrl}`);
     L.push("");
     L.push("What it does:");
-    for (const highlight of product.highlights) L.push(`- ${highlight}`);
-    L.push("");
-    for (const proof of product.proof) L.push(`- **${proof.label}.** ${proof.detail}`);
-    L.push("");
-    L.push(`Built with: ${product.stack.join(", ")}`);
+    for (const feature of product.features) L.push(`- **${feature.name}.** ${feature.detail}`);
     L.push("");
   }
 
